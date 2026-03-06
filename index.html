@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRUDS</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Metamorphous&display=swap');
+    </style>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Macondo&display=swap');
+    </style>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+    </style>
+</head>
+
+<body>
+
+    <div class="all">
+
+        <div class="head">
+
+            <h1 id="CRUDS">CRUDS</h1>
+            <p>Products Management System</p>
+
+        </div>
+
+
+        <!-- Inputs Section -->
+        <div class="inputs">
+
+            <input type="text" placeholder="title" id="title">
+            <div class="price">
+                <input type="number" placeholder="price" id="price">
+                <input type="number" placeholder="taxes" id="taxes">
+                <input type="number" placeholder="ads" id="ads">
+                <input type="number" placeholder="discount" id="discount">
+                <small class="total" id="Total"></small>
+            </div>
+            <div class="final">
+                <input type="number" placeholder="count (at most 100)" id="count">
+                <input type="text" placeholder="category" id="category">
+            </div>
+            <button id="create">create</button>
+
+            <!-- Outputs Section -->
+
+            <div class="outputs">
+
+                <div class="search">
+                    <input id="target" type="text" placeholder="search">
+                    <div class="Sbuttons">
+                        <button onclick="Search('title',this.id)">search by title</button>
+                        <button onclick="Search('category',this.id)">search by category</button>
+                    </div>
+                </div>
+                <button id="deleteAll"></button>
+
+                <table id="table">
+                    <tr>
+                        <th>id</th>
+                        <th>title</th>
+                        <th>price</th>
+                        <th>taxes</th>
+                        <th>ads</th>
+                        <th>discount</th>
+                        <th>total</th>
+                        <th>category</th>
+                        <th>update</th>
+                        <th>delete</th>
+                    </tr>
+                    <tbody id="tBody">
+
+                    </tbody>
+                </table>
+                <button id="arrow"><i class="fa-solid fa-up-long"></i></button>
+            </div>
+
+
+            <br> <br> <br>
+        </div>
+
+
+        <script src="main.js"></script>
+</body>
+
+</html>

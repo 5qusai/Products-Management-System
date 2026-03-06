@@ -1,0 +1,341 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --delete-BG: rgb(211, 4, 4);
+    --update-BG: rgb(15, 88, 196);
+    --update-HV: rgb(0, 102, 255);
+    --delete-HV: rgb(255, 0, 0);
+}
+
+#CRUDS {
+    cursor: pointer;
+}
+
+.all {
+    width: 100%;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    min-height: 800px;
+}
+
+body {
+    background: linear-gradient(to bottom, rgb(20, 20, 20), rgb(33, 33, 33));
+    font-family: "IBM Plex Serif", serif;
+}
+
+.head {
+    width: 100%;
+    height: 140px;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+}
+
+.head h1 {
+    font-size: 50px;
+    font-family: "Metamorphous", serif;
+    color: white;
+    text-transform: uppercase;
+}
+
+.head p {
+    font-family: "Macondo", cursive;
+    font-size: 25px;
+    color: white;
+    text-transform: uppercase;
+}
+
+.inputs {
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    display: grid;
+}
+
+input {
+    border-radius: 10px;
+    background-color: rgb(40, 39, 39);
+    color: rgb(255, 255, 255);
+    font-weight: 500;
+    height: 30px;
+    margin: 10px;
+    padding: 3px;
+    border: 1px solid white;
+    font-size: 15px;
+}
+
+input:focus {
+    background-color: rgb(0, 0, 0);
+    scale: 1.05;
+}
+
+input::placeholder {
+    color: rgb(181, 181, 181);
+    font-weight: 100;
+}
+
+.price,
+.final {
+    display: flex;
+}
+
+button {
+    height: 40px;
+    width: 100%;
+    border-radius: 10px;
+    font-size: 20px;
+    background-color: var(--update-BG);
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 5px 10px;
+}
+
+.inputs>button:hover {
+    background-color: var(--update-HV);
+    letter-spacing: 0.5px;
+    transition: 0.5s;
+}
+
+.Sbuttons>button:hover {
+    background-color: var(--update-HV);
+    letter-spacing: 0.5px;
+    transition: 0.5s;
+}
+
+.total {
+    background-color: var(--delete-BG);
+    color: white;
+    padding: 10px 5px;
+    height: 15px;
+    align-self: center;
+    border-radius: 10px;
+}
+
+.total::before {
+    content: "total: ";
+}
+
+.output {
+    display: grid;
+}
+
+.search {
+    width: 100%;
+    margin: 10px;
+}
+
+.search input {
+    width: 100%;
+}
+
+.Sbuttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 82px;
+}
+
+.update {
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+    height: 35px;
+    width: 50%;
+    padding: 3px 5px;
+    border-radius: 10px;
+    background-color: var(--update-BG);
+    border: none;
+    color: white;
+    cursor: pointer;
+    i {
+        font-size: 18px;
+        align-self: center;
+    }
+}
+
+.update:hover {
+    cursor: pointer;
+    letter-spacing: 0;
+    background-color: var(--update-HV);
+}
+
+.delete:hover {
+    cursor: pointer;
+    letter-spacing: 0;
+    background-color: var(--delete-HV);
+}
+
+.delete {
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+    height: 35px;
+    width: 50%;
+    padding: 3px 5px;
+    border-radius: 10px;
+    background-color: var(--delete-BG);
+    border: none;
+    color: white;
+    cursor: pointer;
+    i {
+        font-size: 18px;
+        align-self: center;
+    }
+}
+
+table {
+    width: 100%;
+    color: white;
+    text-align: center;
+    margin-top: 40px;
+}
+
+table th {
+    text-transform: uppercase;
+    font-size: 15px;
+}
+
+th,
+td {
+    padding: 5px;
+    border: 0.1px solid rgba(71, 71, 71, 0.425);
+}
+
+#arrow {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    width: 35px;
+    height: 35px;
+    position: fixed;
+    bottom: 25px;
+    right: 50px;
+    border-radius: 50%;
+    background-color: var(--update-BG);
+    padding: 5px;
+    i {
+        font-size: 25px;
+        align-self: center;
+    }
+}
+
+#arrow:hover {
+    background-color: var(--update-HV);
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
+
+#deleteAll {
+    margin-top: 20px;
+    background-color: var(--delete-BG);
+}
+
+#deleteAll:hover {
+    cursor: pointer;
+    letter-spacing: 0;
+    background-color: var(--delete-HV);
+    letter-spacing: 0.5px;
+    transition: 0.5s;
+}
+
+@media (max-width: 900px) {
+    .head h1 {
+        font-size: 35px;
+    }
+    .head p {
+        font-size: 20px;
+    }
+    #title {
+        width: 400px;
+        margin: auto;
+    }
+    .inputs {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .price {
+        display: flex;
+        justify-content: center;
+        gap: 5px;
+    }
+    .price input {
+        width: 80px;
+    }
+    #create {
+        max-width: 400px;
+    }
+    .outputs {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .search {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+    #target {
+        width: 400px;
+    }
+    .Sbuttons {
+        padding: 10px;
+        width: 90%;
+        display: flex;
+        align-items: center;
+    }
+    .Sbuttons button {
+        width: 300px;
+    }
+    button {
+        font-size: 15px;
+    }
+    #deleteAll {
+        max-width: 400px;
+    }
+    #table tr th {
+        font-size: 10px;
+    }
+    #table tr {
+        font-size: 10px;
+    }
+    #table {
+        width: 50%;
+    }
+    .update,
+    .delete {
+        width: 20px;
+        height: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .update i,
+    .delete i {
+        font-size: 13px;
+    }
+    #arrow {
+        width: 20px;
+        height: 20px;
+    }
+    #arrow i {
+        font-size: 15px;
+    }
+    th,
+    td {
+        padding: 5px;
+    }
+}
