@@ -39,7 +39,7 @@ body {
 .head h1 {
     font-size: 50px;
     font-family: "Metamorphous", serif;
-    color: white;
+    color: rgb(255, 0, 0);
     text-transform: uppercase;
 }
 
